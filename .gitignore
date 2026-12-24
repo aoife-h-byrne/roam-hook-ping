@@ -1,0 +1,8 @@
+# aoife-h-byrne/roam-hook-ping
+.env.local
+.cache/
+Thumbs.db
+.pytest_cache/
+.DS_Store
+*.tar.gz
+.env
